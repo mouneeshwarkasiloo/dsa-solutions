@@ -1,6 +1,5 @@
 # 🧩 Data Structures & Algorithms (DSA) Solutions
-### 45-Day Engineering Logic Sprint: March 29 – May 12, 2026
-
+### 45-Day Engineering Logic Sprint
 This repository tracks my daily problem-solving progress as I transition from an Electrical Engineering (EEE) background into Software Development. I am following a structured 430-problem curriculum to master logical efficiency.
 
 ---
